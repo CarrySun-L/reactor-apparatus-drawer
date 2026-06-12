@@ -1,0 +1,9 @@
+interface:
+  display_name: "Reactor Apparatus Drawer"
+  short_description: "Create and review editable reactor apparatus schematics with correct flow logic."
+  brand_color: "#2A9D8F"
+  default_prompt: "Use $reactor-apparatus-drawer to draft an apparatus figure brief, then draw a reactor schematic with correct gas, sampling, sensor, and tail-gas paths."
+
+policy:
+  allow_implicit_invocation: true
+
